@@ -9,6 +9,16 @@ const videoSchema = new Schema(
       required: true,
     },
 
+    fileId: {
+      type: String,
+      requred: true,
+    },
+
+    thumbnailUrl: {
+      type: String,
+      required: true,
+    },
+
     // authorId: {
     //   type: String,
     //   required: true,
